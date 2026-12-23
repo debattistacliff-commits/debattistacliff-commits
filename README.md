@@ -21,6 +21,21 @@ Many great apps only speak English, so I try to make mine available in **Maltese
 
 ## 🛠 What I've made
 
+### 🎛 [SwitchBoard](https://github.com/debattistacliff-commits/switchboard) · new
+<a href="https://github.com/debattistacliff-commits/switchboard"><img src="https://raw.githubusercontent.com/debattistacliff-commits/switchboard/HEAD/docs/images/social.png" width="100%" alt="SwitchBoard: the Windows task manager with real switches"></a>
+
+I was fed up with the boring task manager, and with browsers that keep running after I close them. So I made a board with **real switches**. See what is still running, switch it off, and switch it on again when you want it. **Closed means closed.**
+
+<a href="https://github.com/debattistacliff-commits/switchboard/releases/latest/download/SwitchBoard-windows.zip"><img src="https://img.shields.io/badge/Download-SwitchBoard%20for%20Windows-ff7032?style=for-the-badge" alt="Download SwitchBoard for Windows"></a>
+
+### ⛵ [Luzzu](https://github.com/debattistacliff-commits/luzzu) · new
+<a href="https://github.com/debattistacliff-commits/luzzu"><img src="https://raw.githubusercontent.com/debattistacliff-commits/luzzu/HEAD/docs/images/newtab-valletta.png" width="100%" alt="The Luzzu browser with the Valletta Lights theme"></a>
+
+A small, friendly web browser, named after the colourful Maltese fishing boat and built on Servo. It has picture themes with moving lights, a ring of your favourite sites, and tabs at the top, left, right or bottom. It is young, so some websites do not work in it yet.
+
+<a href="https://github.com/debattistacliff-commits/luzzu/releases/latest/download/Luzzu-windows.zip"><img src="https://img.shields.io/badge/Download-Luzzu%20for%20Windows-1971c2?style=for-the-badge" alt="Download Luzzu for Windows"></a>
+<a href="https://github.com/debattistacliff-commits/luzzu/releases/latest/download/Luzzu-linux-x86_64.tar.gz"><img src="https://img.shields.io/badge/Download-Luzzu%20for%20Linux-f2a900?style=for-the-badge&logo=linux&logoColor=black" alt="Download Luzzu for Linux"></a>
+
 ### 💬 [Il-Kelma](https://github.com/debattistacliff-commits/Il-Kelma)
 <a href="https://github.com/debattistacliff-commits/Il-Kelma"><img src="https://raw.githubusercontent.com/debattistacliff-commits/Il-Kelma/HEAD/assets/readme/hero.png" width="100%" alt="Il-Kelma: Kelma Buddy, a friendly speech bubble with a light bulb"></a>
 
