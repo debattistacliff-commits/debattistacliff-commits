@@ -2,6 +2,13 @@
   <img src="assets/header.png" width="100%" alt="Clifford Debattista">
 </p>
 
+<!-- christmas: start -->
+<p align="center">
+  <img src="assets/christmas.png" width="260" alt="Clifford with a Father Christmas hat"><br>
+  <b>🎄 Il-Milied it-Tajjeb! Merry Christmas to all of you and your families. 🎄</b>
+</p>
+<!-- christmas: end -->
+
 <h1 align="center">Hi, I'm Clifford 👋</h1>
 
 <p align="center">
